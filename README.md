@@ -8,7 +8,7 @@ Play: https://famaks.github.io/discovery-child-runner/
 
 ## Credits
 
-- Letter voices: generated with [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox) by Resemble AI (MIT licence). The clips carry its inaudible AI watermark.
+- Voices (letters and spoken phrases): generated with [Chatterbox Multilingual](https://github.com/resemble-ai/chatterbox) by Resemble AI (MIT licence). The clips carry its inaudible AI watermark.
 - 3D engine: [three.js](https://threejs.org) (MIT).
 - Fonts: Baloo Bhaijaan 2 and Cairo (SIL Open Font License).
 - School name, logo and pictures are used with the school's permission.
